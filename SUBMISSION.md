@@ -2,7 +2,7 @@
 
 ## Links
 
-- **Live product:** _<add deployed URL>_
+- **Live product:** _[<add deployed URL>](https://ajaia-docs-yrpe.onrender.com)_
 - **Walkthrough video:** see `VIDEO_URL.txt`
 
 ## Test accounts

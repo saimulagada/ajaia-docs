@@ -2,11 +2,17 @@
 
 A lightweight collaborative document editor: create and format documents, import files, and share them with other users as editors or viewers.
 
-**Live demo:** _<add your deployed URL here>_
+**Live demo:** _[<add your deployed URL here>_](https://ajaia-docs-yrpe.onrender.com)
 
 ## Demo accounts
 
 All seeded accounts use the password **`password123`**.
+
+Testing Credentials are: 
+
+email: "alice@ajaia.test",
+password: "password123"
+
 
 | Account | Starting state |
 | --- | --- |
