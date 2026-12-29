@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: ajaia-docs
+    runtime: docker
+    plan: free
+    healthCheckPath: /
+    envVars:
+      - key: DB_PATH
+        value: /app/data/app.db
